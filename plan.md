@@ -26,7 +26,6 @@ push_swap/
 │   └── sort_utils.c        is_sorted, find_min, find_position
 │
 ├── algorithms/
-│   ├── sort_small.c        2, 3, 5 ar9am
 │   ├── sort_simple.c       O(n²)
 │   ├── sort_medium.c       O(n√n)
 │   ├── sort_complex.c      O(n log n)
