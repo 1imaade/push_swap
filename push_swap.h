@@ -57,16 +57,20 @@ void				sa(t_node **a);
 void				sb(t_node **b);
 void				ss(t_node **a, t_node **b);
 
-
 int					has_duplicate(t_node *a);
 void				error_exit(t_node **a);
-static int			add_number(const char *arg, t_node **a);
 void				parse_args(int argc, char **argv, t_node **a,
 						t_config *config);
 int					ft_atoi_safe(const char *s, int *out);
 int					is_valid_number(const char *s);
 int					parse_flag(const char *arg, t_config *config);
 
-//////////////////        others          //////////////////
+//////////////////        utils          //////////////////
+
+double				compute_disorder(t_node *a);
+void				assign_index(t_node *a);
+int					is_sorted(t_node *a);
+int					find_min(t_node *a);
+int					find_position(t_node *a, int index);
 
 #endif
