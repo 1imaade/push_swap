@@ -47,5 +47,4 @@ void parse_args(int argc, char **argv, t_node **a, t_config *config)
     }
      if(has_duplicate(*a))
         error_exit(a);
-
 }

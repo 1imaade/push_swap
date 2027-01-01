@@ -6,7 +6,7 @@ SRC = main.c operations/*.c parsing/*.c stack/*.c utils/*.c
 all:$(NAME)
 
 $(NAME):$(SRC) push_swap.h
-	$(CC) $(CFLAGS) $(SRC) -o $(NAME)
+	@$(CC) $(CFLAGS) $(SRC) -o $(NAME)
 
 clean: 
 	rm -f $(NAME)

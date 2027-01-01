@@ -1,13 +1,29 @@
 #include "push_swap.h"
 
-int main (int ac,char **av)
+void print_list(t_node *list)
 {
-    t_config config;
-    t_node *stack;
-    stack = malloc(sizeof(t_node));
-    parse_args(ac ,av,&stack,&config);
-    printf("%d",config.strategy);
-    printf("%dset",config.strategy_set);
-    printf("%d",config.bench);
+    int i = 1;
+    printf("================ start ================\n");
+    while (list) {
+        printf("node %d = %d\n", i, list->value);
+        list = list->next;
+        i++;
+    }
+    printf("================  end  ================\n");
+    
+}
 
+int main (int ac, char **av)
+{
+    t_node *stack_a;
+    t_config config;
+
+    stack_a = NULL;
+    parse_args(ac, av, &stack_a, &config);
+    print_list(stack_a);
+    printf("strategy     = %d\n", config.strategy);
+    printf("strategy_set = %d\n", config.strategy_set);
+    printf("bench        = %d\n", config.bench);
+
+    ft_stack_clear(&stack_a);
 }
