@@ -38,7 +38,7 @@ int find_min(t_node *a)
             min = a->index;
         a = a->next; 
     }
-    return min;
+    return (min);
 }
 
 int find_position(t_node *a,int index)
@@ -52,5 +52,5 @@ int find_position(t_node *a,int index)
         position++;
         a = a->next;
     }
-    return -1;
+    return (-1);
 }

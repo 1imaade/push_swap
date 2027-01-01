@@ -54,5 +54,5 @@ static int verification(const char *arg,t_config *config)
 
 int parse_flag(const char *arg, t_config *config)
 {
-    retu`rn(verification(arg,config));
+    return(verification(arg,config));
 }

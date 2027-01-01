@@ -40,11 +40,16 @@ void parse_args(int argc, char **argv, t_node **a, t_config *config)
     {
                 
         if(argv[i][0] == '-' && argv[i][1] == '-')
-            parse_flag(argv[i],config);
+        {
+            if (!parse_flag(argv[i],config))
+                error_exit(a);
+        }
         else if(!add_number(argv[i],a))
             error_exit(a);
         i++;
     }
-     if(has_duplicate(*a))
+    if (!*a)
+        error_exit(a);
+    if(has_duplicate(*a))
         error_exit(a);
 }
